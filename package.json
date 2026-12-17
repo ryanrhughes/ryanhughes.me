@@ -7,11 +7,12 @@
     "build": "npm run build:games && astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "build:games": "npm run build:game && npm run build:milo && npm run build:milo-3d && npm run build:lights-out",
+    "build:games": "npm run build:game && npm run build:milo && npm run build:milo-3d && npm run build:lights-out && npm run build:tiny-trouble",
     "build:game": "node scripts/build-game.mjs coin-pusher-astra",
     "build:milo": "node scripts/build-game.mjs milo",
     "build:milo-3d": "node scripts/build-game.mjs milo-3d",
     "build:lights-out": "node scripts/build-game.mjs lights-out",
+    "build:tiny-trouble": "node scripts/build-game.mjs tiny-trouble",
     "deploy:check": "wrangler deploy --dry-run",
     "deploy": "wrangler deploy"
   },

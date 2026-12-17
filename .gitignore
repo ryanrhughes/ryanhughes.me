@@ -24,3 +24,7 @@ public/games/milo-3d/index.html
 # Rebuilt from games/lights-out by npm run build:lights-out
 games/lights-out/index.html
 public/games/lights-out/index.html
+
+# Rebuilt from games/tiny-trouble by npm run build:tiny-trouble
+games/tiny-trouble/index.html
+public/games/tiny-trouble/index.html

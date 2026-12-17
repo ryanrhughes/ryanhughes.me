@@ -16,6 +16,10 @@ The [games index](https://ryanhughes.me/games/) is built from `src/pages/games.a
 `npm run dev` and `npm run build` run `npm run build:games` to install any locked dependencies
 and build the games into `public` before Astro runs. The generated files are ignored by Git.
 
+[Tiny Trouble](games/tiny-trouble/README.md) at `/games/tiny-trouble/` uses Node alone.
+Run `npm run build:tiny-trouble` to rebuild it. Online rooms use the site's Worker at
+`/tt-room/*`. See the game README for local multiplayer tests and deployment.
+
 [Lights Out](games/lights-out/README.md) at `/games/lights-out/` uses Node alone.
 Run `npm run build:lights-out` to rebuild its standalone HTML and copy it into the site.
 

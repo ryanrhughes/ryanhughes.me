@@ -6,6 +6,12 @@ import '../styles/global.css';
 const base = import.meta.env.BASE_URL;
 const games = [
   {
+    title: 'Tiny Trouble',
+    path: 'games/tiny-trouble/',
+    cover: 'images/games/tiny-trouble.png',
+    description: 'Stack tiny pets, crack a safe and dodge rising lava across 104 levels. Play solo or bring up to seven friends.',
+  },
+  {
     title: 'Lights Out',
     path: 'games/lights-out/',
     cover: 'images/games/lights-out.jpg',
@@ -34,7 +40,7 @@ const games = [
 ---
 <Layout
   title={`Games — ${SITE_TITLE}`}
-  description="Play Lights Out, Milo on Guard 3D, the original Milo on Guard! and Deep Sea Gold Rush in your browser."
+  description="Play Tiny Trouble, Lights Out, Milo on Guard 3D, the original Milo on Guard! and Deep Sea Gold Rush in your browser."
   canonical={absoluteUrl('games')}
   image={`${SITE_URL}/images/games/milo.png`}
   documentClass="doc-scroll"
